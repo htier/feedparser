@@ -1,0 +1,11 @@
+aiogram==3.13.1
+SQLAlchemy==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+APScheduler==3.10.4
+redis==5.2.0
+python-dotenv==1.0.1
+dateparser==1.2.0
+pytz==2024.2
+loguru==0.7.2
+aiohttp==3.11.10
